@@ -1,4 +1,4 @@
-# Hi there, I'm ckSajjad! 👋
+# Hi there, I'm Muhammed Sajjath CK! 👋
 
 ### 👨‍💻 Full Stack Developer | React & ASP.NET Core
 
