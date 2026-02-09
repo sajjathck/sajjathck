@@ -42,19 +42,6 @@ I am a developer based in **Kerala, India**, building scalable web applications 
   </a>
 </p>
 
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-
-[![Sajjad's GitHub Stats](https://github-readme-stats.vercel.app/api?username=sajjathck&show_icons=true&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=sajjathck&layout=compact&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
-
-</div>
-
----
 
 ### 📫 Connect with Me
 
